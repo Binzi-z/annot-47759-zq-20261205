@@ -1,0 +1,15 @@
+{
+  "cabinets": [
+    ["a", 2],
+    ["b", 2]
+  ],
+  "boxes": [
+    ["x", "a", "red"]
+  ],
+  "target": [
+    ["x", "b"]
+  ],
+  "permits": [
+    {"id": "p0", "from": 0, "until": 0}
+  ]
+}

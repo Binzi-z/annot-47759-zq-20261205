@@ -1,0 +1,22 @@
+{
+  "cabinets": [
+    ["z1-a", 2, {"zone": "z1"}],
+    ["z1-b", 2, {"zone": "z1"}],
+    ["z1-x", 1, {"zone": "z1"}],
+    ["z2-a", 2, {"zone": "z2"}],
+    ["z2-b", 2, {"zone": "z2"}]
+  ],
+  "boxes": [
+    ["z1-m", "z1-a", "red"],
+    ["z1-lock", "z1-x", "blue", {"sealed": true}],
+    ["z2-m", "z2-a", "red"]
+  ],
+  "target": [
+    ["z1-m", "z1-b"],
+    ["z2-m", "z2-b"]
+  ],
+  "phases": [
+    {"name": "p0", "startAt": 0, "forbidden": [["red", "blue"]]}
+  ],
+  "permitCount": 20
+}

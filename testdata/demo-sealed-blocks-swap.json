@@ -1,0 +1,17 @@
+{
+  "cabinets": [
+    ["a", 1],
+    ["b", 1],
+    ["c", 1]
+  ],
+  "boxes": [
+    ["s", "c", "gray", {"sealed": true}],
+    ["x", "a", "red"],
+    ["y", "b", "blue"]
+  ],
+  "target": [
+    ["x", "b"],
+    ["y", "a"]
+  ],
+  "permitCount": 8
+}

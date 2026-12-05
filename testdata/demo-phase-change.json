@@ -1,0 +1,21 @@
+{
+  "cabinets": [
+    ["a", 2],
+    ["b", 2],
+    ["buffer", 1]
+  ],
+  "boxes": [
+    ["r", "a", "red"],
+    ["u", "b", "blue"]
+  ],
+  "target": [
+    ["r", "b"],
+    ["u", "a"]
+  ],
+  "phases": [
+    {"name": "free", "startAt": 0, "forbidden": []},
+    {"name": "segregated", "startAt": 2, "forbidden": [["red", "blue"]]}
+  ],
+  "bufferWindow": [1, 3],
+  "permitCount": 6
+}

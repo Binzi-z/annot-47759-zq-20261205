@@ -1,0 +1,17 @@
+{
+  "cabinets": [
+    ["z1-a", 2, {"zone": "z1"}],
+    ["z1-b", 2, {"zone": "z1"}],
+    ["z2-a", 2, {"zone": "z2"}],
+    ["z2-b", 2, {"zone": "z2"}]
+  ],
+  "boxes": [
+    ["z1-m", "z1-a", "red"],
+    ["z2-m", "z2-a", "red"]
+  ],
+  "target": [
+    ["z1-m", "z1-b"],
+    ["z2-m", "z2-b"]
+  ],
+  "permitCount": 20
+}
